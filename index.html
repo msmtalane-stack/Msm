@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080b12"><title>اتاق مخفی: آرمان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+ <div id="topbar"><div class="brand"><span class="mark">⌘</span><div><b>اتاق مخفی</b><small>داستان آرمان • فصل اول</small></div></div><div class="chapter" id="chapter">فصل ۱ — شب بارانی</div><div class="stats"><span>✦ <b id="score">۰</b></span><span id="age">سن: ۱۰</span></div></div>
+ <div id="sceneLabel">محله قدیمی • ساعت ۲۳:۱۷</div>
+ <div id="objective"><small>هدف فعلی</small><b id="objectiveText">به پنجره نزدیک شو و بررسی کن</b></div>
+ <div id="hint">WASD حرکت · E تعامل · ماوس چرخاندن دید</div>
+ <div id="crosshair">＋</div>
+ <div id="dialogue" class="hidden"><div class="dialogue-inner"><div class="speaker" id="speaker">آرمان</div><h2 id="dialogTitle"></h2><p id="dialogText"></p><div id="choices"></div><button id="continue">ادامه <span>←</span></button></div></div>
+ <div id="interact"><span>E</span> بررسی / تعامل</div>
+ <div id="missionToast"></div>
+ <div id="mobileControls"><button id="up">▲</button><div><button id="left">◀</button><button id="down">▼</button><button id="right">▶</button></div><button id="mobileE">تعامل</button></div>
+ <div id="startScreen"><div class="startCard"><div class="eyebrow">یک داستان جنایی تعاملی</div><h1>اتاق مخفی<br><em>آرمان</em></h1><p>همه‌چیز از یک شب بارانی شروع شد. پانزده سال جست‌وجو، یک حقیقت دفن‌شده و شهری که هیچ‌کس در آن بی‌گناه نیست.</p><button id="start">شروع بازی <span>←</span></button><small>نسخه آزمایشی سه‌بعدی وب • برای بهترین تجربه از کامپیوتر استفاده کن</small></div></div>
+</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="game.js"></script>
+</body></html>
