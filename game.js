@@ -1,4 +1,4 @@
-import * as THREE from 'three';
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const game=document.querySelector('#game');
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x080e19);scene.fog=new THREE.Fog(0x080e19,12,42);
 const camera=new THREE.PerspectiveCamera(65,innerWidth/innerHeight,.1,100);camera.position.set(0,4,8);
